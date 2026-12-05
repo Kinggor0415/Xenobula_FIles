@@ -136,11 +136,11 @@
             "id": "flamewall",
             "version": 0,
             "name": "flamewall",
-            "InfosMd5": "0164925f56d4e0dbb9ada352fc97d622",
-            "LevelsMd5": "65d79dacb11c8d8d31002d0776a98ca8",
+            "InfosMd5": "2d3f284207d1d25e1c2e0b24fddf325f",
+            "LevelsMd5": "03fde359c8513d4c307e766018078b24",
             "CoverMd5": "31fabf0628a5fd9e17d717a86677cd83",
             "MusicMd5": "2104602376f474a70fcafc7241e7f211",
-            "MB": 6.070000171661377,
+            "MB": 6.099999904632568,
             "dev": false
         },
         {
