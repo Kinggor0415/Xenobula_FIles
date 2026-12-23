@@ -5,10 +5,10 @@
             "version": 0,
             "name": "macropolis",
             "InfosMd5": "813c2c8348f88a79815c93b170b17cb5",
-            "LevelsMd5": "789658f706d1aadd0a73e0b676cb18ad",
+            "LevelsMd5": "0331b7b2cd009421524a15bc510c79f9",
             "CoverMd5": "e41072e65c348e4d991ddfd611a3b070",
             "MusicMd5": "33b8bb07a0503ec3b997253e59d80ff7",
-            "MB": 4.699999809265137,
+            "MB": 4.880000114440918,
             "dev": false
         },
         {
@@ -170,7 +170,7 @@
             "version": 0,
             "name": "flamelotus",
             "InfosMd5": "685e3f0851818b5f88b7e5989126d3fc",
-            "LevelsMd5": "e2795724a5464c892f3d53db5cd2f4df",
+            "LevelsMd5": "9ab9bf2929fb0f6f691f6afef3d4b93d",
             "CoverMd5": "47c1857ff417598f32fa3898b5cd6b3c",
             "MusicMd5": "6b7cc8d80f06e8bb5463106ff760571b",
             "MB": 5.599999904632568,
