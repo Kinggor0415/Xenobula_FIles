@@ -246,6 +246,17 @@
             "MusicMd5": "",
             "MB": 0.6000000238418579,
             "dev": false
+        },
+        {
+            "id": "tutorial",
+            "version": 0,
+            "name": "tutorial",
+            "InfosMd5": "d7879fc2d3b43ed29445736821b55543",
+            "LevelsMd5": "ce141eac7f825d05269bfe675e78070b",
+            "CoverMd5": "704c23da7d50400a6d9e026912afa6fc",
+            "MusicMd5": "",
+            "MB": 0.7300000190734863,
+            "dev": false
         }
     ],
     "LatestVersion": "0.15.0",
