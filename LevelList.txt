@@ -81,7 +81,7 @@
             "id": "fantasiasonatadestiny",
             "version": 0,
             "name": "fantasiasonatadestiny",
-            "InfosMd5": "13201a9ba2e5f39d6b4b6ed49371a25a",
+            "InfosMd5": "10520e840cc13ce2db8732f202a74334",
             "LevelsMd5": "57d3a8539feaab03ea13ded868916c6c",
             "CoverMd5": "9aaeed5b61528d6b6ef0a43372d09864",
             "MusicMd5": "2214106d3bb931c384169988e25f86a1",
