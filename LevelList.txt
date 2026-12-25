@@ -14,12 +14,12 @@
         {
             "id": "psychedfevereiro",
             "version": 0,
-            "name": "psyched",
+            "name": "psychedfevereiro",
             "InfosMd5": "94d982e5e66b5ac79eae0ebd3260dd8b",
-            "LevelsMd5": "3e63f4a6842363f85a828504ed48b950",
+            "LevelsMd5": "a158f8a07c49e60e028a44b863cdcaab",
             "CoverMd5": "ba7967769ed85da192b505cdb9bacce1",
             "MusicMd5": "06b65d2c02fde35ee72287a0508997f8",
-            "MB": 3.180000066757202,
+            "MB": 3.200000047683716,
             "dev": false
         },
         {
