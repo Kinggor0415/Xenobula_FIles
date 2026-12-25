@@ -191,7 +191,7 @@
             "id": "rainice",
             "version": 0,
             "name": "rainice",
-            "InfosMd5": "2fabe8940cea54ab6366f4cae12992bd",
+            "InfosMd5": "4316ccea9a170f1672b72948374de7f5",
             "LevelsMd5": "9d37b6bfd51802f2d46caee07a598b4a",
             "CoverMd5": "5dfbfc201c21970351cf4f45e8ea19f0",
             "MusicMd5": "a7c273fc35d408933b2a20990ebfd2fb",
