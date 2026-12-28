@@ -59,7 +59,7 @@
             "id": "bcifighter",
             "version": 0,
             "name": "bcifighter",
-            "InfosMd5": "872271fd4597850967db9a22875d3b20",
+            "InfosMd5": "75932d50c2d21ed482296c57809b9739",
             "LevelsMd5": "6f00ed9c2e0d1a51fbbed489bde9ffbc",
             "CoverMd5": "5ae12d81b75b3a5165dab4e826a19dff",
             "MusicMd5": "d272ce3060d29b44462ef6db8f9389cf",
