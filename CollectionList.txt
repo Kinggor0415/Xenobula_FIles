@@ -54,7 +54,7 @@
             "rarity": 0,
             "NameJson": "{   \"English\": \"Xmas 2026\",   \"Chinese_CH\": \"2026圣诞\",   \"Chinese_HK\": \"2026聖誕\",   \"Chinese_TW\": \"2026聖誕\",   \"Japanese\": \"クリスマス 2026\" }",
             "DescriptionJson": "{   \"English\": \"Thinking Iyura\",   \"Chinese_CH\": \"思考中的异响\",   \"Chinese_HK\": \"思考中的異響\",   \"Chinese_TW\": \"思考中的異響\",   \"Japanese\": \"考え事をするイユラ\" }",
-            "md5": "38b34f93e3acdb4b89762e1166c7ead9273797870889998c2b6584eb7216fcfd"
+            "md5": "3c4f7a9164b4c64074cddd359c42f754"
         }
     ]
 }
