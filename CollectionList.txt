@@ -9,7 +9,7 @@
         },
         {
             "ID": "xmastest",
-            "rarity": 2,
+            "rarity": 0,
             "NameJson": "{   \"English\": \"MERRY CHRISTMAS!\",   \"Chinese_CH\": \"圣诞快乐！\",   \"Chinese_HK\": \"聖誕快樂！\",   \"Chinese_TW\": \"聖誕快樂！\",   \"Japanese\": \"メリークリスマス！\" }",
             "DescriptionJson": "",
             "md5": "86193a0f533d090dadf773e06415bf38"
@@ -34,6 +34,27 @@
             "NameJson": "{     \"English\": \"Task Failed Successfully\",     \"Chinese_CH\": \"任务失败，但成功了\",     \"Chinese_HK\": \"任務失敗，但成功了\",     \"Chinese_TW\": \"任務失敗，但成功了\",     \"Japanese\": \"タスク失敗、しかし成功\"   }",
             "DescriptionJson": "{     \"English\": \"Obtained By Getting <b>FullCombo</b> and an <b>A</b> Grade in the same attempt\",     \"Chinese_CH\": \"通过在同一次尝试中同时获得 <b>FullCombo</b> 和 <b>A</b> 评级获得\",     \"Chinese_HK\": \"透過在同一次嘗試中同時獲得 <b>FullCombo</b> 和 <b>A</b> 評級獲得\",     \"Chinese_TW\": \"透過在同一次嘗試中同時獲得 <b>FullCombo</b> 和 <b>A</b> 評級獲得\",     \"Japanese\": \"1回のプレイで <b>FullCombo</b> と <b>A</b> ランクを同時に獲得することで入手\"   }",
             "md5": "38b34f93e3acdb4b89762e1166c7ead9"
+        },
+        {
+            "ID": "2026xmas1",
+            "rarity": 0,
+            "NameJson": "{   \"English\": \"Xmas 2026\",   \"Chinese_CH\": \"2026圣诞\",   \"Chinese_HK\": \"2026聖誕\",   \"Chinese_TW\": \"2026聖誕\",   \"Japanese\": \"クリスマス 2026\" }",
+            "DescriptionJson": "{   \"English\": \"Hoshiya making snowman\",   \"Chinese_CH\": \"星夜堆雪人\",   \"Chinese_HK\": \"星夜堆雪人\",   \"Chinese_TW\": \"星夜堆雪人\",   \"Japanese\": \"雪だるまを作る星夜\" }",
+            "md5": "ce20413e687c1f51bf074933aefe16ba"
+        },
+        {
+            "ID": "2026xmas2",
+            "rarity": 0,
+            "NameJson": "{   \"English\": \"Xmas 2026\",   \"Chinese_CH\": \"2026圣诞\",   \"Chinese_HK\": \"2026聖誕\",   \"Chinese_TW\": \"2026聖誕\",   \"Japanese\": \"クリスマス 2026\" }",
+            "DescriptionJson": "{   \"English\": \"Kumone being a snowman\",   \"Chinese_CH\": \"变成雪人的云音\",   \"Chinese_HK\": \"變成雪人的雲音\",   \"Chinese_TW\": \"變成雪人的雲音\",   \"Japanese\": \"雪だるまになるクモネ\" }",
+            "md5": "fd37f4f92a31b712d20d4c6c4dd4ddf6"
+        },
+        {
+            "ID": "2026xmas3",
+            "rarity": 0,
+            "NameJson": "{   \"English\": \"Xmas 2026\",   \"Chinese_CH\": \"2026圣诞\",   \"Chinese_HK\": \"2026聖誕\",   \"Chinese_TW\": \"2026聖誕\",   \"Japanese\": \"クリスマス 2026\" }",
+            "DescriptionJson": "{   \"English\": \"Thinking Iyura\",   \"Chinese_CH\": \"思考中的异响\",   \"Chinese_HK\": \"思考中的異響\",   \"Chinese_TW\": \"思考中的異響\",   \"Japanese\": \"考え事をするイユラ\" }",
+            "md5": "38b34f93e3acdb4b89762e1166c7ead9273797870889998c2b6584eb7216fcfd"
         }
     ]
 }
