@@ -37,7 +37,7 @@
             "id": "danceofsilence",
             "version": 0,
             "name": "danceofsilence",
-            "InfosMd5": "a6ec1af8c9ccee3794553dba9d463817",
+            "InfosMd5": "3304061f139efd761d9b70f4d0de9feb",
             "LevelsMd5": "85589bc5e6bd4aac6535e4b48d106f27",
             "CoverMd5": "31fabf0628a5fd9e17d717a86677cd83",
             "MusicMd5": "76185bf87afc7ed5651da2a9c395a50f",
